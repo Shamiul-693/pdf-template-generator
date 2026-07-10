@@ -1,0 +1,58 @@
+Metadata-Version: 2.4
+Name: llm-pdf
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: arize-phoenix>=17.2.0
+Requires-Dist: openai>=2.41.0
+Requires-Dist: openinference-instrumentation-openai>=0.1.51
+Requires-Dist: opentelemetry-exporter-otlp>=1.42.1
+Requires-Dist: opentelemetry-sdk>=1.42.1
+Requires-Dist: pymupdf>=1.27.2.3
+Requires-Dist: python-dotenv>=1.2.2
+Requires-Dist: reportlab>=4.5.1
+
+# LLM PDF Document Generator
+
+This project extracts text from a reference PDF, analyzes the document structure and writing style using an LLM, then generates a new document in the same style for a new topic. The generated text can also be exported as a PDF.
+
+## What This Project Does
+
+1. Reads a PDF from `data/sample.pdf`
+2. Extracts all text from the PDF
+3. Sends the extracted text to an OpenAI model
+4. Produces a JSON analysis of the document type, tone, structure, style, and key facts
+5. Uses that analysis plus a new topic prompt to generate a new document
+6. Exports the generated document as a PDF
+
+## Project Structure
+
+```text
+llm-pdf/
+├── data/
+│   └── sample.pdf
+├── outputs/
+│   ├── extracted_text.txt
+│   ├── pdf_analysis.json
+│   ├── raw_llm_output.txt
+│   ├── generated_doc.txt
+│   ├── raw_generated_output.txt
+│   └── generated_doc.pdf
+├── prompts/
+│   ├── extract_info.txt
+│   ├── generate_new_doc.txt
+│   └── new_topic.txt
+├── src/
+│   ├── config.py
+│   ├── pdf_reader.py
+│   ├── llm_client.py
+│   ├── main.py
+│   ├── generate_doc.py
+│   ├── create_pdf.py
+│   ├── export_pdf.py
+│   └── tracing.py
+├── .env
+├── pyproject.toml
+├── uv.lock
+└── README.md

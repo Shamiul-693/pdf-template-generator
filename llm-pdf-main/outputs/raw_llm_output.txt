@@ -1,0 +1,53 @@
+{
+  "document_type": "Ordinanza",
+  "main_topic": "Istituzione di un settore di sosta riservato a motocicli e ciclomotori in via De Marini, Genova",
+  "document_purpose": "Disciplinare la sosta in un tratto di via De Marini creando stalli riservati a motocicli e ciclomotori e revocando i provvedimenti incompatibili.",
+  "target_audience": "Cittadini, utenti della strada, A.S.Ter. SPA, Polizia Locale e amministrazione comunale",
+  "tone": "Istituzionale e amministrativo",
+  "writing_style": "Formale, tecnico-normativo, con motivazioni, riferimenti legislativi e disposizioni operative",
+  "document_structure": [
+    "Intestazione dell'ente e dell'atto",
+    "Oggetto dell'ordinanza",
+    "Premesse e motivazioni",
+    "Pareri e riferimenti normativi",
+    "Dispositivo ordinativo",
+    "Indicazioni operative per l'attuazione",
+    "Clausola di revoca dei provvedimenti contrastanti",
+    "Firma del dirigente e indicazioni sui ricorsi"
+  ],
+  "section_titles": [
+    "ORDINANZA",
+    "OGGETTO: VIA DE MARINI",
+    "IL DIRIGENTE",
+    "ORDINA",
+    "MANDA"
+  ],
+  "repeated_phrases": [
+    "Visto",
+    "Considerato",
+    "Ritenuto",
+    "Per le motivazioni sopra esposte",
+    "istituito un settore di sosta riservato ai motocicli e ciclomotori",
+    "Documento sottoscritto digitalmente"
+  ],
+  "key_facts": [
+    "Atto n. ORM 110 del 05/02/2026",
+    "Comune di Genova, Direzione Mobilità Urbana, Settore Regolazione",
+    "Area interessata: via De Marini, lato ponente, tra il civ. 67 e il civ. 77",
+    "La sosta riservata è destinata a motocicli e ciclomotori",
+    "Gli stalli devono essere disposti parallelamente al marciapiede",
+    "L'efficacia del provvedimento decorre dall'installazione della segnaletica stradale",
+    "Sono revocati i provvedimenti in contrasto con la presente ordinanza",
+    "A.S.Ter. SPA è incaricata dell'installazione della segnaletica",
+    "La Polizia Locale deve verificare la corretta applicazione dell'ordinanza",
+    "Sono richiamati il Codice della Strada, il TUEL, lo Statuto del Comune di Genova e altri decreti tecnici"
+  ],
+  "style_rules": [
+    "Usare formule tipiche degli atti amministrativi come 'Visto', 'Considerato', 'Ritenuto'",
+    "Indicare con precisione luogo, lato della strada e intervallo civico",
+    "Specificare l'efficacia subordinata alla posa della segnaletica",
+    "Includere riferimenti normativi e pareri degli uffici competenti",
+    "Concludere con disposizioni operative e indicazione dei ricorsi"
+  ],
+  "template_pattern": "Intestazione dell'ente -> oggetto dell'ordinanza -> premesse motivazionali e normative -> dispositivo 'ORDINA' con localizzazione e misura adottata -> sezione 'MANDA' con incarichi operativi -> firma del dirigente -> avvertenze sui ricorsi"
+}
